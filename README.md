@@ -1,97 +1,49 @@
-<div align="center">
+# Mohamed Ahmed
 
-# Hey, I'm Mohamed 👋
+Computer Engineering student at Ain Shams University (dual degree with the University of East London), focused on offensive security, penetration testing, and network security.
 
-**Computer Engineering Student · Offensive Security Enthusiast · Ex Stanford Code-in-Place Section Leader**
+Most of my time goes into [TryHackMe](https://tryhackme.com/p/MohamedAhmed0), PortSwigger labs, and expanding my local pentest lab. Open to security internships, collaborations, and CTF teams.
 
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-MohamedAhmed0-red?style=flat-square&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/MohamedAhmed0)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat-square&logo=linkedin)](https://linkedin.com/in/mohamed-ahmed-abdelhamid)
-[![Email](https://img.shields.io/badge/Email-mohameddabdelhamid@gmail.com-gray?style=flat-square&logo=gmail)](mailto:mohameddabdelhamid@gmail.com)
+### Experience
 
-</div>
+**Network & Security Intern — BARQ Systems** (Jul 2026 - Aug 2026)
+- Configured firewall policies, NAT, routing, and HA clusters on FortiGate and Palo Alto (Panorama), including App-ID and User-ID rules.
+- Deployed F5 LTM/ASM for SSL offloading, load balancing, and application-layer security.
+- Configured L2/L3 campus networks (VLANs, STP, EtherChannel) and handled log analysis and incident response with FortiAnalyzer and Kaspersky Endpoint Security.
 
----
+**Penetration Testing Intern — Tips Hindawi** (Jun 2026 - Aug 2026)
+- Completed mentored pentesting training across PortSwigger, PicoCTF, and TryHackMe labs.
+- Focused on web exploitation (XSS, CSRF, IDOR, business logic flaws), Linux privilege escalation, applied cryptography, and networking.
 
-## 🧠 About Me
+**Section Leader — Stanford Code in Place** (Apr 2025 - Jun 2025)
+- Mentored 10+ international students through Stanford's 6-week Python curriculum with a 100% project completion rate.
 
-I'm a Computer Engineering student at **Ain Shams University** (dual degree with the University of East London), obsessed with understanding how systems break — and how to make them harder to break.
+### Projects
 
-I spend my time building offensive security labs, hunting vulnerabilities, and writing reports that actually explain what went wrong. When I'm not hacking boxes on TryHackMe or Metasploitable, I was mentoring Stanford's Code-in-Place students.
+**Hasalty — Family Finance App (CBE Fin Yology Competition)**
+Cross-platform family finance app representing Ain Shams University in the Central Bank of Egypt & EBI FinTech initiative.
+- Built the authentication and financial data storage modules using secure coding practices.
+- Identified 5+ vulnerabilities through attack surface analysis (mapped to OWASP A02 and A07) and delivered a severity-rated threat modeling report with remediation steps.
 
-> *"Offense informs defense. You can't secure what you don't understand how to attack."*
+**Offensive Security Home Lab**
+Segmented VirtualBox environment built to simulate multi-stage attacks locally.
+- Runs Kali Linux against Metasploitable and custom targets for recon, vulnerability scanning, and packet analysis (Nmap, Burp Suite, Wireshark).
+- Documented findings and remediation steps in structured pentest reports.
 
----
+### Stack
 
-## ⚔️ What I Do
+- **Languages:** C++, Python, JavaScript, Bash
+- **Offensive & Analysis:** Kali Linux, Nmap, Burp Suite, Metasploit, Wireshark, OWASP Top 10, Threat Modeling, OSINT
+- **Enterprise & Networking:** FortiGate, Palo Alto (Panorama), F5 LTM/ASM, FortiAnalyzer, TCP/IP, HTTP/HTTPS, DNS, TLS, SSH, Linux, VirtualBox, Git
 
-```
-Recon → Scanning → Exploitation → Reporting
-```
+### Education
 
-- 🔍 **Penetration Testing** — multi-stage attack chains in isolated lab environments  
-- 🕸️ **Web Security** — OWASP Top 10, Burp Suite, attack surface analysis  
-- 📡 **Network Analysis** — TCP/IP, Wireshark, traffic inspection  
-- 🧾 **Threat Modeling** — formal reports with severity ratings and remediation steps  
-- 🔐 **Secure Development** — building auth and data storage modules with security-first thinking  
+**Ain Shams University / University of East London (UEL)** — B.Eng. in Computer Engineering & Software Systems (Expected June 2027)
 
----
+### Currently
 
-## 🛠️ Tech Stack
+- Building out multi-subnet topologies in my home lab
+- Grinding PortSwigger Web Security Academy, TryHackMe, and CTFs
+- Digging deeper into web app exploitation and Linux privilege escalation
 
-**Languages**  
-`C++` `Python` `JavaScript` `Bash/Shell`
-
-**Security Tools**  
-`Kali Linux` `Nmap` `Burp Suite` `Metasploit` `Wireshark`
-
-**Networking**  
-`TCP/IP` `DNS` `HTTP/HTTPS` `TLS` `SSH` `ARP` `ICMP`
-
-**Platforms & Infra**  
-`VirtualBox` `Linux` `Git`
-
----
-
-## 🔬 Projects
-
-### 🏠 Home Lab — Offensive Security Practice Environment
-Built a fully segmented offensive security lab to simulate real-world attack scenarios.
-- Deployed **Kali Linux**, **Metasploitable**, and custom vulnerable targets in isolated VirtualBox networks
-- Ran recon, web vuln scanning, and traffic analysis across **5+ environments**
-- Produced structured pentest reports: attack paths, findings, remediation
-
----
-
-### 🏦 Fintech Security Analysis — National Bank of Egypt Competition
-Security analysis on a cross-platform family finance application.
-- Built authentication and financial data storage modules with secure coding practices
-- Discovered **5+ vulnerabilities** — insecure auth flows, unencrypted data at rest — mapped to **OWASP A02 & A07**
-- Delivered a formal threat modeling report as the team's primary security deliverable
-
----
-
-## 🎓 Education & Teaching
-
-**Ain Shams University** — B.Eng. Computer Engineering & Software Systems *(Expected June 2027)*  
-Dual degree with the University of East London (UEL)
-
-**Stanford University — Code-in-Place Section Leader** *(Apr–Jun 2025)*  
-- Mentored **10+ international students** across Stanford's 6-week Python curriculum
-- Achieved **100% project completion rate**
-- Created instructional materials that brought complete beginners to shipping their own projects
-
----
-
-## 📈 Currently
-
-- 🧪 Expanding my home lab with more complex network topologies
-- 📚 Deepening knowledge in web application security and exploit development
-- 🎯 Grinding TryHackMe rooms and CTF challenges
-
----
-
-<div align="center">
-
-*Open to internships, collaborations, and CTF teams. Let's connect.*
-
-</div>
+[Portfolio](https://mohamedabdelhamid0.github.io/) · [TryHackMe](https://tryhackme.com/p/MohamedAhmed0) · [LinkedIn](https://www.linkedin.com/in/mohamed-ahmed-abdelhamid/)
